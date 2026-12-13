@@ -12,6 +12,11 @@ public:
     AMechanicsCharacter();
     virtual void Tick(float DeltaTime) override;
     virtual void SetupPlayerInputComponent(UInputComponent* PlayerInputComponent) override;
+
+    float NoiseReportTimer = 0.0f;
+
+    UPROPERTY(EditDefaultsOnly, Category = "AI|Noise")
+    float SprintNoiseInterval = 0.5f;
     UPROPERTY(EditDefaultsOnly, Category = "Input")
     UInputAction* SprintAction = nullptr;
     UPROPERTY(EditDefaultsOnly, Category = "Input")
@@ -23,6 +28,8 @@ public:
     UPROPERTY(BlueprintReadOnly, Category = "Stamina")
     float Stamina = 100.0f;
     UPROPERTY(BlueprintAssignable, Category = "Interaction")
+
+    
     FOnInteraction OnInteraction;
 protected:
     virtual void BeginPlay() override;

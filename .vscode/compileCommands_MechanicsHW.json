@@ -1,0 +1,34 @@
+[
+	{
+		"file": "C:\\Vlad\\Gits\\MyProject\\Source\\MechanicsHW\\MechanicsHW.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Vlad\\Gits\\MyProject\\.vscode\\compileCommands_MechanicsHW\\MechanicsHW.0.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Vlad\\Gits\\MyProject\\Source\\MechanicsHW\\Private\\GhostAIController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Vlad\\Gits\\MyProject\\.vscode\\compileCommands_MechanicsHW\\MechanicsHW.0.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Vlad\\Gits\\MyProject\\Source\\MechanicsHW\\Private\\GhostCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Vlad\\Gits\\MyProject\\.vscode\\compileCommands_MechanicsHW\\MechanicsHW.0.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Vlad\\Gits\\MyProject\\Source\\MechanicsHW\\Private\\MechanicsCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Vlad\\Gits\\MyProject\\.vscode\\compileCommands_MechanicsHW\\MechanicsHW.0.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Source"
+	}
+]
